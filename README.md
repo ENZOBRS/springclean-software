@@ -36,6 +36,7 @@ Tema escuro, fundo preto com detalhes em verde.
 
 ## Como usar
 
+-Tutorial no Discord https://discord.gg/pMw9fQnVu
 1. Baixe o `springclean.jar`.
 2. Instale o Java 21 (https://adoptium.net/), se ainda não tiver.
 3. Dê dois cliques no arquivo, ou rode `java -jar springclean.jar` pelo terminal.
