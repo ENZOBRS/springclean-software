@@ -74,10 +74,10 @@ As fotos usam números de exemplo.
 - A atualização lê dois arquivos públicos deste repositório (`latest.txt` e o instalador da release) e só abre o instalador se o SHA-256 conferir. Não usa chave nem senha.
 - A limpeza só age em pastas permitidas e nunca apaga arquivos pessoais fora delas.
 
-## Feedback e ajuda
+## Feedback 
 
 - Formulário de feedback: **Configurações > Abrir formulário**, dentro do app.
-- Tutorial no Discord: https://discord.gg/pMw9fQnVu
+
 
 ## Status
 
