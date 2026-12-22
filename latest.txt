@@ -1,0 +1,3 @@
+version=2.0.19
+url=https://github.com/ENZOBRS/springclean-software/releases/download/v2.0.19/SpringClean-2.0.19.exe
+sha256=9de384046c6e86c4ae507a56f6471eaff959b26842ac42c6f2c8a82f1ebaa77a
