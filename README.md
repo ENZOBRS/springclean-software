@@ -1,52 +1,44 @@
 # SpringClean
 
-Otimizador de sistema para Windows, focado em quem joga no PC.
+Otimizador de sistema para Windows, feito para quem joga no PC: limpa o lixo que se acumula, troca o plano de energia e prepara o computador para jogar.
 
-Limpa arquivos temporários acumulados, troca planos de energia e mostra em tempo real o que está consumindo CPU, RAM e GPU no seu computador.
+## Baixar
 
-## Funcionalidades
+1. Baixe o instalador mais recente em **[Releases](https://github.com/ENZOBRS/springclean-software/releases/latest)** (`SpringClean-<versão>.exe`).
+2. Dê dois cliques. Não precisa instalar o Java: ele já vem dentro do instalador.
+3. O Windows vai pedir permissão de administrador. O SpringClean precisa dela para limpar pastas do sistema e trocar o plano de energia.
 
-**Limpeza de Disco** — remove arquivos temporários e de prefetch acumulados. Tem opção de criar um ponto de restauração do Windows antes de limpar.
+> **Aviso do Windows:** o instalador ainda não é assinado digitalmente, então o SmartScreen pode mostrar "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. Para conferir o arquivo, o SHA-256 da versão mais recente está em [`latest.txt`](latest.txt), e cada release mostra o código do arquivo.
 
-<img width="1363" height="835" alt="Captura de tela 2026-09-04 165528" src="https://github.com/user-attachments/assets/85f6e1a1-414d-4fc7-b741-d25d815e1e61" />
+Se você já tem a versão 2.0.19 ou mais nova, o próprio app avisa quando há versão nova: **Configurações > Atualização**.
 
+## O que faz
 
-**Limpeza Profunda** — limpa cache de DNS, lixo do Windows Update e cache de navegadores (Chrome, Edge, Brave, Opera GX).
+- **Visão geral:** mostra todos os seus discos, quanto dá para liberar, o uso de processador, memória e placa de vídeo e o plano de energia atual.
+- **Limpeza:** apaga arquivos temporários, cache de navegadores (Chrome, Edge, Brave, Opera GX) e restos do Windows Update. Só mexe em arquivos com mais de 24 horas, não segue atalhos de pasta e pula o que estiver em uso. A Lixeira vem desmarcada.
+- **Planos de energia:** alterna entre Economia, Equilibrado e Desempenho Máximo sem entrar nas configurações do Windows.
+- **Modo Jogo:** avisa quando detecta um jogo aberto, troca para o plano de Desempenho Máximo e fecha os programas que você marcar (por exemplo, Spotify). Ao desativar, tudo volta como estava.
+- **Configurações:** iniciar com o Windows (como administrador, escondido), segundo plano com ícone perto do relógio, botão de atualização e formulário de feedback.
 
-<img width="1357" height="837" alt="Captura de tela 2026-09-04 165545" src="https://github.com/user-attachments/assets/f281241b-8ac2-4cd8-b8e4-1df9733d00d8" />
+## Segurança e privacidade
 
+- O app não envia dados seus. O botão de feedback só abre um formulário no navegador.
+- A atualização lê dois arquivos públicos deste repositório (`latest.txt` e o instalador da release) e só abre o instalador se o SHA-256 conferir. Não usa chave nem senha.
+- A limpeza só age em pastas permitidas e nunca apaga arquivos pessoais fora delas.
 
-**Planos de Energia** — troca entre Economia, Equilibrado e Desempenho Máximo sem precisar entrar nas configurações do Windows.
+## Feedback e ajuda
 
-<img width="1360" height="837" alt="Captura de tela 2026-09-04 165552" src="https://github.com/user-attachments/assets/4098bdd4-9b91-4816-bf77-f2341376c7a6" />
-
-
-**Modo Jogo** — monitor de sistema: uso de CPU, memória, GPU e quais processos estão consumindo mais recursos no momento.
-
-<img width="1361" height="837" alt="Captura de tela 2026-09-04 165612" src="https://github.com/user-attachments/assets/f59758ff-87f6-46cd-b925-7b19ef4fc53a" />
-
-
-**Feedback** — manda sugestão ou reporta problema direto pelo app.
-
-**Iniciar com o Windows** — opção de abrir o app automaticamente ao ligar o PC.
-
-## Visual
-
-Tema escuro, fundo preto com detalhes em verde.
-
-## Como usar
-
--Tutorial no Discord https://discord.gg/pMw9fQnVu
-1. Baixe o `springclean.jar`.
-2. Instale o Java 21 (https://adoptium.net/), se ainda não tiver.
-3. Dê dois cliques no arquivo, ou rode `java -jar springclean.jar` pelo terminal.
-
-Ainda não tem instalador que dispense o Java — está nos planos.
+- Formulário de feedback: **Configurações > Abrir formulário**, dentro do app.
+- Tutorial no Discord: https://discord.gg/pMw9fQnVu
 
 ## Status
 
-Primeira versão, ainda em teste. Vou continuar ajustando funcionalidades e a interface.
+Em desenvolvimento ativo (versão 2.x). Se algo travar ou faltar, conte pelo formulário.
+
+## Versão antiga (v1)
+
+A v1 era um `.jar` que exigia o Java 21 e abria sem permissão de administrador. Está na release `v1.0.0` só para referência; use a versão 2.
 
 ## Feito com
 
-Java 21, Spring Boot, JavaFX, AtlantaFX, OSHI.
+Java 21, Spring Boot, JavaFX, AtlantaFX, OSHI, JNA.
