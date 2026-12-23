@@ -68,6 +68,44 @@ Iniciar com o Windows, continuar rodando perto do relógio, procurar atualizaç�
 
 As fotos usam números de exemplo.
 
+## Antes e depois: v1 e v2
+
+### O design
+
+| v1 | v2 |
+|---|---|
+| <img src="imagens/v1-inicio.png" alt="Tela inicial na v1" width="420"> | <img src="imagens/visao-geral.png" alt="Tela inicial na v2" width="420"> |
+| <img src="imagens/v1-limpeza.png" alt="Limpeza na v1" width="420"> | <img src="imagens/limpeza.png" alt="Limpeza na v2" width="420"> |
+| <img src="imagens/v1-modo-jogo.png" alt="Modo Jogo na v1" width="420"> | <img src="imagens/modo-jogo.png" alt="Modo Jogo na v2" width="420"> |
+| <img src="imagens/v1-energia.png" alt="Energia na v1" width="420"> | <img src="imagens/energia.png" alt="Energia na v2" width="420"> |
+
+### O que mudou
+
+| | v1 | v2 |
+|---|---|---|
+| **Instalação** | Arquivo `.jar`, precisava instalar o Java | Instalador `.exe` com o Java incluído |
+| **Administrador** | Abria sem permissão de administrador | Abre como administrador pelo atalho, sem perguntar toda vez |
+| **Espaço para liberar** | Mostrava "1.2 GB" fixo ao abrir | Mede de verdade, por categoria e por disco |
+| **Lixeira** | Não limpava | Limpa, se você marcar |
+| **Modo Jogo** | Só mostrava o uso do PC | Também avisa quando um jogo abre, fecha o que você marcar e troca o plano de energia |
+| **Histórico** | Não tinha | Mostra as limpezas já feitas |
+| **Segundo plano** | Não tinha | Continua perto do relógio ao fechar a janela |
+| **Atualização** | Baixar de novo na mão | Botão dentro do app |
+
+A v2 não tem duas opções da v1: limpar o cache de DNS e criar ponto de restauração.
+
+### O peso do app
+
+A versão 2.0.24 lê o uso do PC direto do Windows, sem abrir outros programas, e parou de redesenhar a tela sem necessidade.
+
+| Com a tela Visão geral aberta | 2.0.23 | 2.0.24 |
+|---|---|---|
+| **Processador** (parte do PC inteiro) | cerca de 8% | cerca de 0,4% |
+| **Memória em uso** | cerca de 700 MB | cerca de 290 MB |
+| **Programas abertos por trás em 30 s** | 16 | 0 |
+
+Média de duas medições de 30 segundos em um PC com Ryzen 7 5700X3D (16 threads) e 16 GB de memória. No seu PC os números mudam.
+
 ## Segurança e privacidade
 
 - O app não envia dados seus. O botão de feedback só abre um formulário no navegador.
