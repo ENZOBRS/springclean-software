@@ -1,3 +1,3 @@
-version=2.0.24
-url=https://github.com/ENZOBRS/springclean-software/releases/download/v2.0.24/SpringClean-2.0.24.exe
-sha256=641b532cd7de8e8f37cbbfa5c9c311f9aed1a0c8a16e073fe941fd1ff5555173
+version=2.0.35
+url=https://github.com/ENZOBRS/springclean-software/releases/download/v2.0.35/SpringClean-2.0.35.exe
+sha256=6afbc96569a2b9978df31fc7bafc7c4a53845139b19f9a6d1b02e822115be451
